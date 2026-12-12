@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+font-family: Arial, sans-serif;
+background-color: whitesmoke;
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+h2{
+margin-bottom: 15px;
+}
+
+.BasicForm{
+background-color: white;
+border: 1px solid #ddd;
+border-radius: 12px;
+width: 50%;
+min-width: 400px;
+max-width: 600px;
+padding: 30px;
+box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.extras,
+.delivery,
+.Bread{
+display: flex;
+align-items: center;
+flex-wrap: wrap;
+gap: 7px;
+margin-bottom: 20px;
+}
+
+.text{
+font-weight: bold;
+margin-right: 15px;
+margin-bottom: 15px;
+}
+
+.phone,
+.NumberOfSandwiches,
+.snif{
+margin-bottom: 20px;
+align-items: center;
+flex-wrap: wrap;
+}
+
+button {
+width: 100%;
+padding: 12px;
+background-color: #2563eb;
+color: white;
+border: none;
+border-radius: 6px;
+font-size: 16px;
+font-weight: bold;
+cursor: pointer;
+}
+
+button:hover {
+background-color: #1d4ed8;
+}
+
+/* I have asked the chat for this/
+
+/* Chrome, Safari, Edge */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Firefox */
+input[type="number"] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
+
+.error{
+font-weight: bold;
+color: red;
+margin-top: 5px;
+}

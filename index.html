@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Order Form</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <form id="myform">
+<div class="BasicForm">
+<h2 id="fejlec">Please take your order here!</h2>
+
+<div class="text"> <p1>Please choose a basic!</p1></div>
+<div class="Bread">
+<input type="radio" id="baguette" name="Bread" value="Baguette">
+<label for="baguette">Baguette</label>
+<input type="radio" id="pita" name="Bread" value="Pita">
+<label for="baguette">Pita</label>
+<input type="radio" id="Laffa" name="Bread" value="Laffa">
+<label for="baguette">Laffa</label>
+<input type="radio" id="bread" name="Bread" value="Toast">
+<label for="baguette">Toast</label>
+<div class="error" id="BreadError"></div>
+</div>
+
+<div class="text"> <p2>Please choose extras!</p2></div>
+<div class="extras">
+<input type="radio" id="pickles" name="extras" value="pickles">
+<label for="pickles">Pickles</label>
+<input type="radio" id="Olives" name="extras" value="Olives">
+<label for="Olives">Olives</label>
+<input type="radio" id="Tomatoes" name="extras" value="Tomatoes">
+<label for="Tomatoes">Tomatos</label>
+<input type="radio" id="lettuce" name="extras" value="lettuce">
+<label for="lettuce">Lettuce</label>
+<div class="error" id="extrasError"></div>
+</div>
+
+<div class="text"> <p3>Please choose Delivery!</p3></div>
+<div class="delivery">
+<input type="radio" id="homed" name="delivery" value="homed">
+<label for="homed">Delivery to home</label>
+<input type="radio" id="eatinp" name="delivery" value="eatingp">
+<label for="eatingp">Eating at the restaurant</label>
+<input type="radio" id="takeit" name="delivery" value="takeit">
+<label for="takeit">Pick up</label>
+<div class="error" id="deliveryError"></div>
+</div>
+
+<div class="phone">
+<label for="phone">Phone Number:</label>
+<input type="number" id="phone" placeholder="+972()">
+<div class="error" id="phoneError"></div>
+
+</div>
+
+<div class="NumberOfSandwiches">
+<label for="NumberOfSandwiches">Number of sandwiches:</label>
+<input type="number" name="NumberOfSandwiches" placeholder="">
+<div class="error" id="sandwichError"></div>
+</div>
+
+<div class="snif">
+<label for="snif">Please choose a restaurant:</label>
+<select name="snif" id="snif" placeholder="Restaurants">
+<option value="" disabled selected hidden>Choose</option>
+<option value="Dizengoff Center">Dizengoff Center</option>
+<option value="Azrieli Mall">Azrieli Mall</option>
+<option value="Ramat Aviv Mall">Ramat Aviv Mall</option>
+</select>
+<div class="error" id="snifError"></div>
+
+</div>
+
+<button type="button" onclick="letsOrder()"> Send</button>
+
+</div>
+    </form>
+    <script src="index.js"> </script>
+</body>
+</html>
